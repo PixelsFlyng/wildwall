@@ -1,0 +1,46 @@
+{
+  "formato": "wildwall-fondo",
+  "v": 1,
+  "tipo": "programado",
+  "nombre": { "es": "Ejemplo de islas", "en": "Islands example" },
+  "descripcion": {
+    "es": "Fondo mínimo hecho con el esqueleto del SDK: agua lisa, tierra con núcleo, puntitos y una orilla que se ondula.",
+    "en": "Minimal wallpaper made with the SDK skeleton: flat water, land with a core, dots and a rippling shore."
+  },
+  "autor": "Wildwall",
+  "entrada": "ejemplo-islas.html",
+  "paletas": [
+    {
+      "nombre": { "es": "Arcilla", "en": "Clay" },
+      "colores": ["#1f3a52", "#d9c6a5", "#6e4b3a", "#f1e7d3", "#8a6a4c"],
+      "noche": ["#0d1a28", "#4a4034", "#2e2320", "#b9ab92", "#6b5640"]
+    },
+    {
+      "nombre": { "es": "Musgo", "en": "Moss" },
+      "colores": ["#24384a", "#b9c79a", "#3f5a3a", "#e6efd2", "#5f7a4a"],
+      "noche": ["#101b24", "#3a4430", "#1e2a1c", "#a9b894", "#4a5c3a"]
+    },
+    {
+      "nombre": { "es": "Ciruela", "en": "Plum" },
+      "colores": ["#1c1830", "#d8bfd0", "#6a3a5c", "#f3e6ee", "#9a6a88"],
+      "noche": ["#0c0a18", "#43354a", "#2c1828", "#c2aabb", "#6e4a62"]
+    }
+  ],
+  "grupos": [
+    {
+      "nombre": { "es": "Aspecto", "en": "Look" },
+      "controles": [
+        { "clave": "isla", "nombre": { "es": "Tamaño de isla", "en": "Island size" }, "tipo": "deslizador", "min": 100, "max": 200, "paso": 5, "defecto": 120 },
+        { "clave": "borde", "nombre": { "es": "Movimiento del borde", "en": "Edge motion" }, "tipo": "deslizador", "min": 0, "max": 100, "paso": 5, "defecto": 35 }
+      ]
+    },
+    {
+      "nombre": { "es": "Tierra", "en": "Land" },
+      "controles": [
+        { "clave": "rugosidad", "nombre": { "es": "Costa irregular", "en": "Coast roughness" }, "tipo": "deslizador", "min": 0, "max": 100, "paso": 1, "defecto": 50 },
+        { "clave": "puntitos", "nombre": { "es": "Puntitos", "en": "Dots" }, "tipo": "deslizador", "min": 0, "max": 100, "paso": 1, "defecto": 50 }
+      ]
+    }
+  ],
+  "reacciones": { "puntero": false, "clic": false, "hora": true, "sonido": false }
+}

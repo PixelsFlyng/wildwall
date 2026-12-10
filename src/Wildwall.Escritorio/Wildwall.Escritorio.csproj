@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <RootNamespace>Wildwall.Escritorio</RootNamespace>
+    <UseWindowsForms>true</UseWindowsForms>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Wildwall.Contratos\Wildwall.Contratos.csproj" />
+    <InternalsVisibleTo Include="Wildwall.Escritorio.Pruebas" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,205 @@
+{
+  "formato": "wildwall-fondo",
+  "v": 1,
+  "tipo": "programado",
+  "nombre": {
+    "es": "Cosmos",
+    "en": "Cosmos"
+  },
+  "descripcion": {
+    "es": "Una nebulosa con franjas de polvo, cúmulos y una galaxia lejana. Tus íconos y ventanas abren claros de vacío con planetas y lunas en la orilla; el puntero curva la luz, el clic hace estallar una supernova y el polvo brilla con la música.",
+    "en": "A nebula with dust lanes, star clusters and a distant galaxy. Your icons and windows open clearings of empty space with planets and moons on the edge; the pointer bends light, a click sets off a supernova and the dust glows with your music."
+  },
+  "autor": "Wildwall",
+  "entrada": "index.html",
+  "paletas": [
+    {
+      "nombre": {
+        "es": "Nebulosa violeta",
+        "en": "Violet nebula"
+      },
+      "colores": [
+        "#07040f",
+        "#3b1d6e",
+        "#1b3c7a",
+        "#120c2e",
+        "#f3eef8"
+      ],
+      "noche": [
+        "#05030a",
+        "#2f175a",
+        "#152f63",
+        "#0e0924",
+        "#ffffff"
+      ]
+    },
+    {
+      "nombre": {
+        "es": "Nebulosa magenta",
+        "en": "Magenta nebula"
+      },
+      "colores": [
+        "#08040c",
+        "#5a1661",
+        "#23336e",
+        "#1a0b26",
+        "#f8eef4"
+      ],
+      "noche": [
+        "#050308",
+        "#4a1250",
+        "#1d2a5c",
+        "#140820",
+        "#ffffff"
+      ]
+    },
+    {
+      "nombre": {
+        "es": "Aurora",
+        "en": "Aurora"
+      },
+      "colores": [
+        "#030a10",
+        "#0f4a4a",
+        "#1b3c7a",
+        "#0a1a26",
+        "#eef8f6"
+      ],
+      "noche": [
+        "#02070b",
+        "#0c3c3c",
+        "#163266",
+        "#08141e",
+        "#ffffff"
+      ]
+    }
+  ],
+  "grupos": [
+    {
+      "nombre": {
+        "es": "Aspecto",
+        "en": "Look"
+      },
+      "controles": [
+        {
+          "clave": "isla",
+          "nombre": {
+            "es": "Tamaño de isla",
+            "en": "Island size"
+          },
+          "tipo": "deslizador",
+          "min": 100,
+          "max": 200,
+          "paso": 5,
+          "defecto": 120
+        },
+        {
+          "clave": "borde",
+          "nombre": {
+            "es": "Movimiento del borde",
+            "en": "Edge motion"
+          },
+          "tipo": "deslizador",
+          "min": 0,
+          "max": 100,
+          "paso": 5,
+          "defecto": 35
+        }
+      ]
+    },
+    {
+      "nombre": {
+        "es": "Claros",
+        "en": "Clearings"
+      },
+      "controles": [
+        {
+          "clave": "planetas",
+          "nombre": {
+            "es": "Planetas y lunas",
+            "en": "Planets and moons"
+          },
+          "tipo": "deslizador",
+          "min": 0,
+          "max": 100,
+          "paso": 1,
+          "defecto": 60
+        },
+        {
+          "clave": "polvo",
+          "nombre": {
+            "es": "Anillo de polvo",
+            "en": "Dust ring"
+          },
+          "tipo": "deslizador",
+          "min": 0,
+          "max": 100,
+          "paso": 1,
+          "defecto": 60
+        }
+      ]
+    },
+    {
+      "nombre": {
+        "es": "Cielo",
+        "en": "Sky"
+      },
+      "controles": [
+        {
+          "clave": "nebulosa",
+          "nombre": {
+            "es": "Nebulosa",
+            "en": "Nebula"
+          },
+          "tipo": "deslizador",
+          "min": 0,
+          "max": 100,
+          "paso": 1,
+          "defecto": 75
+        },
+        {
+          "clave": "estrellas",
+          "nombre": {
+            "es": "Estrellas",
+            "en": "Stars"
+          },
+          "tipo": "deslizador",
+          "min": 0,
+          "max": 100,
+          "paso": 1,
+          "defecto": 60
+        },
+        {
+          "clave": "fugaces",
+          "nombre": {
+            "es": "Estrellas fugaces",
+            "en": "Shooting stars"
+          },
+          "tipo": "deslizador",
+          "min": 0,
+          "max": 100,
+          "paso": 1,
+          "defecto": 40
+        },
+        {
+          "clave": "parallax",
+          "nombre": {
+            "es": "Profundidad con el puntero",
+            "en": "Pointer parallax"
+          },
+          "tipo": "interruptor",
+          "min": 0,
+          "max": 1,
+          "paso": 1,
+          "defecto": 1
+        }
+      ]
+    }
+  ],
+  "reacciones": {
+    "puntero": true,
+    "clic": true,
+    "hora": true,
+    "sonido": true
+  }
+}

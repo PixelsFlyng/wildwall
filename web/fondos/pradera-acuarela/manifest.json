@@ -1,0 +1,193 @@
+{
+  "formato": "wildwall-fondo",
+  "v": 1,
+  "tipo": "programado",
+  "nombre": {
+    "es": "Pradera en acuarela",
+    "en": "Watercolor meadow"
+  },
+  "descripcion": {
+    "es": "Manchas de acuarela, pasto que se mece con el viento y flores que crecen alrededor de tus íconos y ventanas. Las mariposas siguen al puntero y de noche salen las luciérnagas.",
+    "en": "Watercolor washes, grass swaying in the wind and flowers growing around your icons and windows. Butterflies follow the pointer and fireflies come out at night."
+  },
+  "autor": "Wildwall",
+  "entrada": "index.html",
+  "paletas": [
+    {
+      "nombre": {
+        "es": "Primavera",
+        "en": "Spring"
+      },
+      "colores": [
+        "#cfe6f2",
+        "#9cc68a",
+        "#4f7a4a",
+        "#f2a7c3",
+        "#8fb6e0"
+      ],
+      "noche": [
+        "#1f2a44",
+        "#35523f",
+        "#26402f",
+        "#c784a3",
+        "#6f8fc0"
+      ]
+    },
+    {
+      "nombre": {
+        "es": "Otoño",
+        "en": "Autumn"
+      },
+      "colores": [
+        "#f1e3d3",
+        "#c9a26b",
+        "#6b4a2b",
+        "#d0603f",
+        "#8a6fae"
+      ],
+      "noche": [
+        "#2a2230",
+        "#4a3c2e",
+        "#2e2219",
+        "#a04c36",
+        "#6a5788"
+      ]
+    },
+    {
+      "nombre": {
+        "es": "Lavanda",
+        "en": "Lavender"
+      },
+      "colores": [
+        "#e7e3f3",
+        "#a9b98f",
+        "#4f5f45",
+        "#a78bd6",
+        "#e8a1c4"
+      ],
+      "noche": [
+        "#1e1b2e",
+        "#3a4536",
+        "#262e22",
+        "#7f68a8",
+        "#b07a98"
+      ]
+    }
+  ],
+  "grupos": [
+    {
+      "nombre": {
+        "es": "Aspecto",
+        "en": "Look"
+      },
+      "controles": [
+        {
+          "clave": "isla",
+          "nombre": {
+            "es": "Tamaño de isla",
+            "en": "Island size"
+          },
+          "tipo": "deslizador",
+          "min": 100,
+          "max": 200,
+          "paso": 5,
+          "defecto": 120
+        },
+        {
+          "clave": "borde",
+          "nombre": {
+            "es": "Movimiento del borde",
+            "en": "Edge motion"
+          },
+          "tipo": "deslizador",
+          "min": 0,
+          "max": 100,
+          "paso": 5,
+          "defecto": 35
+        }
+      ]
+    },
+    {
+      "nombre": {
+        "es": "Pradera",
+        "en": "Meadow"
+      },
+      "controles": [
+        {
+          "clave": "pasto",
+          "nombre": {
+            "es": "Pasto",
+            "en": "Grass"
+          },
+          "tipo": "deslizador",
+          "min": 0,
+          "max": 100,
+          "paso": 1,
+          "defecto": 60
+        },
+        {
+          "clave": "flores",
+          "nombre": {
+            "es": "Flores",
+            "en": "Flowers"
+          },
+          "tipo": "deslizador",
+          "min": 0,
+          "max": 100,
+          "paso": 1,
+          "defecto": 50
+        }
+      ]
+    },
+    {
+      "nombre": {
+        "es": "Ambiente",
+        "en": "Atmosphere"
+      },
+      "controles": [
+        {
+          "clave": "manchas",
+          "nombre": {
+            "es": "Manchas de acuarela",
+            "en": "Watercolor washes"
+          },
+          "tipo": "deslizador",
+          "min": 0,
+          "max": 100,
+          "paso": 1,
+          "defecto": 60
+        },
+        {
+          "clave": "viento",
+          "nombre": {
+            "es": "Viento",
+            "en": "Wind"
+          },
+          "tipo": "deslizador",
+          "min": 0,
+          "max": 100,
+          "paso": 1,
+          "defecto": 40
+        },
+        {
+          "clave": "mariposas",
+          "nombre": {
+            "es": "Mariposas",
+            "en": "Butterflies"
+          },
+          "tipo": "deslizador",
+          "min": 0,
+          "max": 8,
+          "paso": 1,
+          "defecto": 3
+        }
+      ]
+    }
+  ],
+  "reacciones": {
+    "puntero": true,
+    "clic": true,
+    "hora": true,
+    "sonido": true
+  }
+}

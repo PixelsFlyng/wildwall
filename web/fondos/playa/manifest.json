@@ -1,0 +1,53 @@
+{
+  "formato": "wildwall-fondo",
+  "v": 1,
+  "tipo": "programado",
+  "nombre": { "es": "Playa", "en": "Beach" },
+  "descripcion": {
+    "es": "Tus íconos y ventanas son bancos de arena en un mar turquesa, con espuma que va y viene, palmeras, conchas, estrellas de mar y luna de noche.",
+    "en": "Your icons and windows become sandbanks in a turquoise sea, with foam that comes and goes, palm trees, shells, starfish and a moon at night."
+  },
+  "autor": "Wildwall",
+  "entrada": "index.html",
+  "paletas": [
+    {
+      "nombre": { "es": "Coral", "en": "Coral" },
+      "colores": ["#3fa9b5", "#f2d8c9", "#8a6a5c", "#ff9a8a", "#f7fbfa"],
+      "noche": ["#0e3b4a", "#4a3a3a", "#3e3440", "#b86a66", "#9fc3cc"]
+    },
+    {
+      "nombre": { "es": "Atardecer", "en": "Sunset" },
+      "colores": ["#2f7f9c", "#f4cfc4", "#8a5a62", "#ff7f7a", "#fff1ec"],
+      "noche": ["#13283f", "#4a3440", "#3a2a3a", "#a8585e", "#c8b4c8"]
+    },
+    {
+      "nombre": { "es": "Laguna", "en": "Lagoon" },
+      "colores": ["#3bb8a6", "#eadfd2", "#6e6458", "#f08a7c", "#f4fffb"],
+      "noche": ["#0b3a3a", "#3e3a36", "#34302c", "#a8645c", "#a7d4cc"]
+    }
+  ],
+  "grupos": [
+    {
+      "nombre": { "es": "Aspecto", "en": "Look" },
+      "controles": [
+        { "clave": "isla", "nombre": { "es": "Tamaño de isla", "en": "Island size" }, "tipo": "deslizador", "min": 100, "max": 200, "paso": 5, "defecto": 120 },
+        { "clave": "borde", "nombre": { "es": "Movimiento del borde", "en": "Edge motion" }, "tipo": "deslizador", "min": 0, "max": 100, "paso": 5, "defecto": 35 }
+      ]
+    },
+    {
+      "nombre": { "es": "Mar", "en": "Sea" },
+      "controles": [
+        { "clave": "oleaje", "nombre": { "es": "Altura del oleaje", "en": "Wave height" }, "tipo": "deslizador", "min": 0, "max": 100, "paso": 1, "defecto": 50 },
+        { "clave": "brillo", "nombre": { "es": "Brillo del agua", "en": "Water shine" }, "tipo": "deslizador", "min": 0, "max": 100, "paso": 1, "defecto": 60 }
+      ]
+    },
+    {
+      "nombre": { "es": "Arena", "en": "Sand" },
+      "controles": [
+        { "clave": "palmeras", "nombre": { "es": "Cantidad de palmeras", "en": "Palm trees" }, "tipo": "deslizador", "min": 0, "max": 100, "paso": 1, "defecto": 45 },
+        { "clave": "sol", "nombre": { "es": "Hora del sol", "en": "Sun time" }, "tipo": "deslizador", "min": 0, "max": 100, "paso": 1, "defecto": 35 }
+      ]
+    }
+  ],
+  "reacciones": { "puntero": true, "clic": true, "hora": true, "sonido": true }
+}

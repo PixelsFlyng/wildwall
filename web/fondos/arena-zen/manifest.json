@@ -1,0 +1,205 @@
+{
+  "formato": "wildwall-fondo",
+  "v": 1,
+  "tipo": "programado",
+  "nombre": {
+    "es": "Jardín de arena zen",
+    "en": "Zen sand garden"
+  },
+  "descripcion": {
+    "es": "Arena rastrillada con surcos que rodean tus íconos y ventanas, musgo y piedras en el borde y hojas que caen. El puntero rastrilla y el clic deja caer una gota.",
+    "en": "Raked sand with furrows that circle your icons and windows, moss and pebbles at the edge and falling leaves. The pointer rakes and a click drops a ripple."
+  },
+  "autor": "Wildwall",
+  "entrada": "index.html",
+  "paletas": [
+    {
+      "nombre": {
+        "es": "Arena",
+        "en": "Sand"
+      },
+      "colores": [
+        "#e8dcc4",
+        "#cdbe9f",
+        "#5e564a",
+        "#7c8b5b",
+        "#c98f7a"
+      ],
+      "noche": [
+        "#2e2a24",
+        "#433d33",
+        "#8d8577",
+        "#55603f",
+        "#7a6458"
+      ]
+    },
+    {
+      "nombre": {
+        "es": "Ceniza",
+        "en": "Ash"
+      },
+      "colores": [
+        "#dcdad5",
+        "#bdb9b0",
+        "#45423d",
+        "#6f7d6a",
+        "#a88f8a"
+      ],
+      "noche": [
+        "#24252a",
+        "#36373c",
+        "#7f8088",
+        "#4d5a4c",
+        "#6e6066"
+      ]
+    },
+    {
+      "nombre": {
+        "es": "Cerezo",
+        "en": "Cherry blossom"
+      },
+      "colores": [
+        "#efe3dc",
+        "#d6c1b7",
+        "#5a4a48",
+        "#7d8f62",
+        "#e48aa6"
+      ],
+      "noche": [
+        "#2a2328",
+        "#3c3237",
+        "#8a7a7e",
+        "#566447",
+        "#9a5f74"
+      ]
+    }
+  ],
+  "grupos": [
+    {
+      "nombre": {
+        "es": "Aspecto",
+        "en": "Look"
+      },
+      "controles": [
+        {
+          "clave": "isla",
+          "nombre": {
+            "es": "Tamaño de isla",
+            "en": "Island size"
+          },
+          "tipo": "deslizador",
+          "min": 100,
+          "max": 200,
+          "paso": 5,
+          "defecto": 120
+        },
+        {
+          "clave": "borde",
+          "nombre": {
+            "es": "Movimiento del borde",
+            "en": "Edge motion"
+          },
+          "tipo": "deslizador",
+          "min": 0,
+          "max": 100,
+          "paso": 5,
+          "defecto": 35
+        }
+      ]
+    },
+    {
+      "nombre": {
+        "es": "Surcos",
+        "en": "Furrows"
+      },
+      "controles": [
+        {
+          "clave": "separacion",
+          "nombre": {
+            "es": "Separación de los surcos",
+            "en": "Furrow spacing"
+          },
+          "tipo": "deslizador",
+          "min": 6,
+          "max": 30,
+          "paso": 1,
+          "defecto": 11
+        },
+        {
+          "clave": "anillos",
+          "nombre": {
+            "es": "Surcos alrededor",
+            "en": "Furrows around"
+          },
+          "tipo": "deslizador",
+          "min": 2,
+          "max": 16,
+          "paso": 1,
+          "defecto": 7
+        },
+        {
+          "clave": "ondulacion",
+          "nombre": {
+            "es": "Ondulación",
+            "en": "Waviness"
+          },
+          "tipo": "deslizador",
+          "min": 0,
+          "max": 100,
+          "paso": 1,
+          "defecto": 30
+        }
+      ]
+    },
+    {
+      "nombre": {
+        "es": "Jardín",
+        "en": "Garden"
+      },
+      "controles": [
+        {
+          "clave": "tamano",
+          "nombre": {
+            "es": "Borde de musgo",
+            "en": "Moss border"
+          },
+          "tipo": "deslizador",
+          "min": 6,
+          "max": 120,
+          "paso": 1,
+          "defecto": 24
+        },
+        {
+          "clave": "piedras",
+          "nombre": {
+            "es": "Piedras",
+            "en": "Pebbles"
+          },
+          "tipo": "deslizador",
+          "min": 0,
+          "max": 100,
+          "paso": 1,
+          "defecto": 50
+        },
+        {
+          "clave": "hojas",
+          "nombre": {
+            "es": "Hojas que caen",
+            "en": "Falling leaves"
+          },
+          "tipo": "deslizador",
+          "min": 0,
+          "max": 40,
+          "paso": 1,
+          "defecto": 10
+        }
+      ]
+    }
+  ],
+  "reacciones": {
+    "puntero": true,
+    "clic": true,
+    "hora": true,
+    "sonido": true
+  }
+}

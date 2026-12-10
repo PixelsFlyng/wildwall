@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "dependencies": {
+    "net10.0-windows7.0": {
+      "wildwall.contratos": {
+        "type": "Project"
+      },
+      "wildwall.datos": {
+        "type": "Project",
+        "dependencies": {
+          "Wildwall.Contratos": "[1.0.0, )"
+        }
+      },
+      "wildwall.pruebas.base": {
+        "type": "Project"
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "formato": "wildwall-fondo",
+  "v": 1,
+  "tipo": "programado",
+  "nombre": { "es": "Carta náutica", "en": "Nautical chart" },
+  "descripcion": {
+    "es": "Una carta de navegación: tus íconos y ventanas son islas rodeadas de isóbatas, con cifras de sondeo, grilla de coordenadas, rosa graduada y boyas que titilan.",
+    "en": "A navigation chart: your icons and windows become islands ringed by depth contours, with soundings, a coordinate grid, a graduated compass and blinking buoys."
+  },
+  "autor": "Wildwall",
+  "entrada": "index.html",
+  "paletas": [
+    {
+      "nombre": { "es": "Almirantazgo", "en": "Admiralty" },
+      "colores": ["#eef2f4", "#2f6e93", "#1d4e73", "#c2185b", "#2e8b57"],
+      "noche": ["#1a3b58", "#0b1f33", "#7fb4d6", "#e0608e", "#4fc08a"]
+    },
+    {
+      "nombre": { "es": "Noche de radar", "en": "Radar night" },
+      "colores": ["#030d08", "#0d2418", "#39d98a", "#ff4d6d", "#1fbf75"],
+      "noche": ["#020805", "#0a1a12", "#2fb874", "#d9455f", "#189c60"]
+    },
+    {
+      "nombre": { "es": "Papel claro", "en": "Light paper" },
+      "colores": ["#f7f4ec", "#4f6878", "#55606b", "#b83a4b", "#3f7f62"],
+      "noche": ["#1b1d22", "#2a2a28", "#a8b4bf", "#d0687a", "#6fae90"]
+    }
+  ],
+  "grupos": [
+    {
+      "nombre": { "es": "Aspecto", "en": "Look" },
+      "controles": [
+        { "clave": "isla", "nombre": { "es": "Tamaño de isla", "en": "Island size" }, "tipo": "deslizador", "min": 100, "max": 200, "paso": 5, "defecto": 120 },
+        { "clave": "borde", "nombre": { "es": "Movimiento del borde", "en": "Edge motion" }, "tipo": "deslizador", "min": 0, "max": 100, "paso": 5, "defecto": 35 }
+      ]
+    },
+    {
+      "nombre": { "es": "Costa", "en": "Coast" },
+      "controles": [
+        { "clave": "isobatas", "nombre": { "es": "Isóbatas", "en": "Depth contours" }, "tipo": "deslizador", "min": 1, "max": 8, "paso": 1, "defecto": 5 },
+        { "clave": "separacion", "nombre": { "es": "Separación de las isóbatas", "en": "Contour spacing" }, "tipo": "deslizador", "min": 8, "max": 60, "paso": 1, "defecto": 22 }
+      ]
+    },
+    {
+      "nombre": { "es": "Carta", "en": "Chart" },
+      "controles": [
+        { "clave": "sondeos", "nombre": { "es": "Cifras de sondeo", "en": "Soundings" }, "tipo": "deslizador", "min": 0, "max": 100, "paso": 1, "defecto": 50 },
+        { "clave": "grilla", "nombre": { "es": "Grilla de coordenadas", "en": "Coordinate grid" }, "tipo": "interruptor", "min": 0, "max": 1, "paso": 1, "defecto": 1 },
+        { "clave": "rosa", "nombre": { "es": "Rosa graduada", "en": "Compass rose" }, "tipo": "interruptor", "min": 0, "max": 1, "paso": 1, "defecto": 1 },
+        { "clave": "boyas", "nombre": { "es": "Boyas", "en": "Buoys" }, "tipo": "deslizador", "min": 0, "max": 16, "paso": 1, "defecto": 6 }
+      ]
+    }
+  ],
+  "reacciones": { "puntero": true, "clic": true, "hora": true, "sonido": true }
+}

@@ -1,0 +1,47 @@
+{
+  "formato": "wildwall-fondo",
+  "v": 1,
+  "tipo": "programado",
+  "nombre": { "es": "Terminal", "en": "Terminal" },
+  "descripcion": {
+    "es": "Pantalla de fósforo con lluvia de caracteres que se aparta de tus íconos. Cada isla tiene un contorno de caracteres que un cursor de escaneo recorre. La paleta elige el juego de caracteres.",
+    "en": "Phosphor screen with a rain of characters that steers around your icons. Each island has an outline of characters that a scan cursor runs along. The palette picks the character set."
+  },
+  "autor": "Wildwall",
+  "entrada": "index.html",
+  "paletas": [
+    {
+      "nombre": { "es": "Binario", "en": "Binary" },
+      "colores": ["#050A08", "#0C2A20", "#35F0A0", "#123A2C", "#FF8A6B"],
+      "noche": ["#030605", "#0A2219", "#25A870", "#0D281F", "#B3614B"]
+    },
+    {
+      "nombre": { "es": "Símbolos", "en": "Symbols" },
+      "colores": ["#04080C", "#0A2430", "#3FD8F0", "#10303C", "#FF7A9A"],
+      "noche": ["#020507", "#081C26", "#2C97A8", "#0B222B", "#B3566C"]
+    },
+    {
+      "nombre": { "es": "Hexadecimal", "en": "Hexadecimal" },
+      "colores": ["#0A0610", "#26102A", "#FF5FB8", "#3A1838", "#5FE0F0"],
+      "noche": ["#060409", "#1C0B20", "#B34381", "#291128", "#43A0A8"]
+    }
+  ],
+  "grupos": [
+    {
+      "nombre": { "es": "Aspecto", "en": "Look" },
+      "controles": [
+        { "clave": "isla", "nombre": { "es": "Tamaño de isla", "en": "Island size" }, "tipo": "deslizador", "min": 100, "max": 200, "paso": 5, "defecto": 120 },
+        { "clave": "borde", "nombre": { "es": "Movimiento del borde", "en": "Edge motion" }, "tipo": "deslizador", "min": 0, "max": 100, "paso": 5, "defecto": 35 }
+      ]
+    },
+    {
+      "nombre": { "es": "Pantalla", "en": "Screen" },
+      "controles": [
+        { "clave": "lluvia", "nombre": { "es": "Velocidad de la lluvia", "en": "Rain speed" }, "tipo": "deslizador", "min": 0, "max": 100, "paso": 5, "defecto": 50 },
+        { "clave": "fosforo", "nombre": { "es": "Brillo del fósforo", "en": "Phosphor glow" }, "tipo": "deslizador", "min": 0, "max": 100, "paso": 5, "defecto": 60 },
+        { "clave": "escaneo", "nombre": { "es": "Líneas de escaneo", "en": "Scan lines" }, "tipo": "deslizador", "min": 0, "max": 100, "paso": 5, "defecto": 40 }
+      ]
+    }
+  ],
+  "reacciones": { "puntero": true, "clic": true, "hora": true, "sonido": true }
+}

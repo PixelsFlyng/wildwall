@@ -1,0 +1,193 @@
+{
+  "formato": "wildwall-fondo",
+  "v": 1,
+  "tipo": "programado",
+  "nombre": {
+    "es": "Archipiélago neón",
+    "en": "Neon archipelago"
+  },
+  "descripcion": {
+    "es": "Placas oscuras con costas de neón, circuitos y faros, sobre un mar con rejilla de horizonte y un sol a rayas. Una luz recorre el borde de cada isla; el halo late con la música y la estela del mouse es de un solo color.",
+    "en": "Dark plates with neon shores, circuits and beacons, on a gridded sea under a striped sun. A light runs around the edge of each island; the glow pulses with your music and the mouse trail is a single color."
+  },
+  "autor": "Wildwall",
+  "entrada": "index.html",
+  "paletas": [
+    {
+      "nombre": {
+        "es": "Magenta y cyan",
+        "en": "Magenta and cyan"
+      },
+      "colores": [
+        "#0a0710",
+        "#1b1030",
+        "#f0128e",
+        "#1fd1f0",
+        "#8a12f0"
+      ],
+      "noche": [
+        "#050308",
+        "#120a20",
+        "#a30d62",
+        "#138ba3",
+        "#4f0a8f"
+      ]
+    },
+    {
+      "nombre": {
+        "es": "Violeta y menta",
+        "en": "Violet and mint"
+      },
+      "colores": [
+        "#08060f",
+        "#17112b",
+        "#a64dff",
+        "#3dffc5",
+        "#5b2bd6"
+      ],
+      "noche": [
+        "#040208",
+        "#0e091b",
+        "#6a32a6",
+        "#249e7c",
+        "#351a80"
+      ]
+    },
+    {
+      "nombre": {
+        "es": "Rojo y azul",
+        "en": "Red and blue"
+      },
+      "colores": [
+        "#0a0508",
+        "#1d0d17",
+        "#ff2a4a",
+        "#2a7dff",
+        "#a0124a"
+      ],
+      "noche": [
+        "#040203",
+        "#11070d",
+        "#a61a30",
+        "#1a52a6",
+        "#5c0b2c"
+      ]
+    }
+  ],
+  "grupos": [
+    {
+      "nombre": {
+        "es": "Aspecto",
+        "en": "Look"
+      },
+      "controles": [
+        {
+          "clave": "isla",
+          "nombre": {
+            "es": "Tamaño de isla",
+            "en": "Island size"
+          },
+          "tipo": "deslizador",
+          "min": 100,
+          "max": 200,
+          "paso": 5,
+          "defecto": 120
+        },
+        {
+          "clave": "borde",
+          "nombre": {
+            "es": "Movimiento del borde",
+            "en": "Edge motion"
+          },
+          "tipo": "deslizador",
+          "min": 0,
+          "max": 100,
+          "paso": 5,
+          "defecto": 35
+        }
+      ]
+    },
+    {
+      "nombre": {
+        "es": "Neón",
+        "en": "Neon"
+      },
+      "controles": [
+        {
+          "clave": "brillo",
+          "nombre": {
+            "es": "Brillo del neón",
+            "en": "Neon glow"
+          },
+          "tipo": "deslizador",
+          "min": 0,
+          "max": 100,
+          "paso": 1,
+          "defecto": 70
+        },
+        {
+          "clave": "circuitos",
+          "nombre": {
+            "es": "Circuitos",
+            "en": "Circuits"
+          },
+          "tipo": "deslizador",
+          "min": 0,
+          "max": 100,
+          "paso": 1,
+          "defecto": 60
+        }
+      ]
+    },
+    {
+      "nombre": {
+        "es": "Mar",
+        "en": "Sea"
+      },
+      "controles": [
+        {
+          "clave": "rejilla",
+          "nombre": {
+            "es": "Rejilla del horizonte",
+            "en": "Horizon grid"
+          },
+          "tipo": "deslizador",
+          "min": 0,
+          "max": 100,
+          "paso": 1,
+          "defecto": 60
+        },
+        {
+          "clave": "sol",
+          "nombre": {
+            "es": "Sol a rayas",
+            "en": "Striped sun"
+          },
+          "tipo": "interruptor",
+          "min": 0,
+          "max": 1,
+          "paso": 1,
+          "defecto": 1
+        },
+        {
+          "clave": "particulas",
+          "nombre": {
+            "es": "Partículas de luz",
+            "en": "Light particles"
+          },
+          "tipo": "deslizador",
+          "min": 0,
+          "max": 300,
+          "paso": 1,
+          "defecto": 110
+        }
+      ]
+    }
+  ],
+  "reacciones": {
+    "puntero": true,
+    "clic": true,
+    "hora": true,
+    "sonido": true
+  }
+}

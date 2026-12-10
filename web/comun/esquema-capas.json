@@ -1,0 +1,400 @@
+{
+ "formato": "wildwall-esquema-capas",
+ "v": 1,
+ "maxCapas": 24,
+ "maxImagenes": 12,
+ "comunes": {
+  "visible": {
+   "t": "bool",
+   "defecto": true
+  }
+ },
+ "tipos": {
+  "fondo": {
+   "max": 1,
+   "props": {
+    "estilo": {
+     "t": "opcion",
+     "opciones": [
+      "liso",
+      "degrade",
+      "papel",
+      "ruido",
+      "imagen"
+     ],
+     "defecto": "papel"
+    },
+    "color": {
+     "t": "color",
+     "defecto": 0
+    },
+    "color2": {
+     "t": "color",
+     "defecto": 1
+    },
+    "angulo": {
+     "t": "numero",
+     "min": 0,
+     "max": 360,
+     "paso": 1,
+     "defecto": 90
+    },
+    "grano": {
+     "t": "numero",
+     "min": 0,
+     "max": 1,
+     "paso": 0.05,
+     "defecto": 0.3
+    },
+    "imagen": {
+     "t": "imagen",
+     "defecto": null
+    },
+    "ajuste": {
+     "t": "opcion",
+     "opciones": [
+      "cubrir",
+      "mosaico"
+     ],
+     "defecto": "cubrir"
+    }
+   }
+  },
+  "terreno": {
+   "max": 4,
+   "props": {
+    "alrededor": {
+     "t": "opcion",
+     "opciones": [
+      "iconos",
+      "ventanas",
+      "ambos"
+     ],
+     "defecto": "ambos"
+    },
+    "radio": {
+     "t": "numero",
+     "min": 0,
+     "max": 300,
+     "paso": 1,
+     "defecto": 40
+    },
+    "irregularidad": {
+     "t": "numero",
+     "min": 0,
+     "max": 1,
+     "paso": 0.05,
+     "defecto": 0.4
+    },
+    "detalle": {
+     "t": "numero",
+     "min": 0,
+     "max": 1,
+     "paso": 0.05,
+     "defecto": 0.5
+    },
+    "color": {
+     "t": "color",
+     "defecto": 1
+    },
+    "textura": {
+     "t": "opcion",
+     "opciones": [
+      "liso",
+      "puntos",
+      "rayas",
+      "papel",
+      "imagen"
+     ],
+     "defecto": "liso"
+    },
+    "imagen": {
+     "t": "imagen",
+     "defecto": null
+    },
+    "opacidad": {
+     "t": "numero",
+     "min": 0,
+     "max": 1,
+     "paso": 0.05,
+     "defecto": 1
+    }
+   }
+  },
+  "borde": {
+   "max": 6,
+   "props": {
+    "terreno": {
+     "t": "entero",
+     "min": 0,
+     "max": 3,
+     "paso": 1,
+     "defecto": 0
+    },
+    "estilo": {
+     "t": "opcion",
+     "opciones": [
+      "linea",
+      "costa",
+      "halo",
+      "anillos",
+      "punteado"
+     ],
+     "defecto": "costa"
+    },
+    "ancho": {
+     "t": "numero",
+     "min": 0.5,
+     "max": 40,
+     "paso": 0.5,
+     "defecto": 2
+    },
+    "anillos": {
+     "t": "entero",
+     "min": 1,
+     "max": 12,
+     "paso": 1,
+     "defecto": 3
+    },
+    "separacion": {
+     "t": "numero",
+     "min": 2,
+     "max": 80,
+     "paso": 1,
+     "defecto": 10
+    },
+    "color": {
+     "t": "color",
+     "defecto": 2
+    },
+    "opacidad": {
+     "t": "numero",
+     "min": 0,
+     "max": 1,
+     "paso": 0.05,
+     "defecto": 1
+    },
+    "animado": {
+     "t": "bool",
+     "defecto": true
+    },
+    "velocidad": {
+     "t": "numero",
+     "min": 0,
+     "max": 5,
+     "paso": 0.1,
+     "defecto": 1
+    },
+    "movimiento": {
+     "t": "numero",
+     "min": 0,
+     "max": 100,
+     "paso": 5,
+     "defecto": 35
+    },
+    "estiloMovimiento": {
+     "t": "opcion",
+     "opciones": [
+      "olas",
+      "luz",
+      "ondulado",
+      "escalones"
+     ],
+     "defecto": "olas"
+    }
+   }
+  },
+  "decoraciones": {
+   "max": 8,
+   "props": {
+    "forma": {
+     "t": "opcion",
+     "opciones": [
+      "estrellas",
+      "arboles",
+      "montes",
+      "olas",
+      "piedras",
+      "flores",
+      "puntos",
+      "imagen"
+     ],
+     "defecto": "olas"
+    },
+    "imagen": {
+     "t": "imagen",
+     "defecto": null
+    },
+    "donde": {
+     "t": "opcion",
+     "opciones": [
+      "agua",
+      "tierra",
+      "borde",
+      "todo"
+     ],
+     "defecto": "agua"
+    },
+    "densidad": {
+     "t": "numero",
+     "min": 0,
+     "max": 1,
+     "paso": 0.05,
+     "defecto": 0.3
+    },
+    "tamano": {
+     "t": "numero",
+     "min": 2,
+     "max": 200,
+     "paso": 1,
+     "defecto": 16
+    },
+    "variacion": {
+     "t": "numero",
+     "min": 0,
+     "max": 1,
+     "paso": 0.05,
+     "defecto": 0.3
+    },
+    "color": {
+     "t": "color",
+     "defecto": 3
+    },
+    "opacidad": {
+     "t": "numero",
+     "min": 0,
+     "max": 1,
+     "paso": 0.05,
+     "defecto": 0.8
+    },
+    "animado": {
+     "t": "bool",
+     "defecto": true
+    }
+   }
+  },
+  "particulas": {
+   "max": 4,
+   "props": {
+    "forma": {
+     "t": "opcion",
+     "opciones": [
+      "puntos",
+      "burbujas",
+      "hojas",
+      "chispas",
+      "copos",
+      "imagen"
+     ],
+     "defecto": "puntos"
+    },
+    "imagen": {
+     "t": "imagen",
+     "defecto": null
+    },
+    "cantidad": {
+     "t": "entero",
+     "min": 0,
+     "max": 400,
+     "paso": 1,
+     "defecto": 60
+    },
+    "tamano": {
+     "t": "numero",
+     "min": 1,
+     "max": 60,
+     "paso": 1,
+     "defecto": 3
+    },
+    "velocidad": {
+     "t": "numero",
+     "min": 0,
+     "max": 5,
+     "paso": 0.1,
+     "defecto": 0.5
+    },
+    "direccion": {
+     "t": "numero",
+     "min": 0,
+     "max": 360,
+     "paso": 1,
+     "defecto": 270
+    },
+    "donde": {
+     "t": "opcion",
+     "opciones": [
+      "agua",
+      "tierra",
+      "todo"
+     ],
+     "defecto": "todo"
+    },
+    "color": {
+     "t": "color",
+     "defecto": 4
+    },
+    "opacidad": {
+     "t": "numero",
+     "min": 0,
+     "max": 1,
+     "paso": 0.05,
+     "defecto": 0.7
+    },
+    "evitar": {
+     "t": "bool",
+     "defecto": true
+    }
+   }
+  },
+  "reacciones": {
+   "max": 1,
+   "props": {
+    "puntero": {
+     "t": "opcion",
+     "opciones": [
+      "nada",
+      "onda",
+      "empuje",
+      "brillo",
+      "estela"
+     ],
+     "defecto": "onda"
+    },
+    "clic": {
+     "t": "opcion",
+     "opciones": [
+      "nada",
+      "onda",
+      "estallido",
+      "flores"
+     ],
+     "defecto": "onda"
+    },
+    "sonido": {
+     "t": "opcion",
+     "opciones": [
+      "nada",
+      "pulso",
+      "ondas",
+      "particulas"
+     ],
+     "defecto": "pulso"
+    },
+    "intensidad": {
+     "t": "numero",
+     "min": 0,
+     "max": 1,
+     "paso": 0.05,
+     "defecto": 0.6
+    },
+    "radio": {
+     "t": "numero",
+     "min": 10,
+     "max": 400,
+     "paso": 1,
+     "defecto": 120
+    }
+   }
+  }
+ }
+}

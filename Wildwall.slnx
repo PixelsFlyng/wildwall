@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Wildwall.Contratos/Wildwall.Contratos.csproj" />
+    <Project Path="src/Wildwall.Escritorio/Wildwall.Escritorio.csproj" />
+    <Project Path="src/Wildwall.Datos/Wildwall.Datos.csproj" />
+    <Project Path="src/Wildwall.App/Wildwall.App.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Wildwall.Pruebas.Base/Wildwall.Pruebas.Base.csproj" />
+    <Project Path="tests/Wildwall.Escritorio.Pruebas/Wildwall.Escritorio.Pruebas.csproj" />
+    <Project Path="tests/Wildwall.Datos.Pruebas/Wildwall.Datos.Pruebas.csproj" />
+    <Project Path="tests/Wildwall.App.Pruebas/Wildwall.App.Pruebas.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,48 @@
+{
+  "formato": "wildwall-fondo",
+  "v": 1,
+  "tipo": "programado",
+  "nombre": { "es": "Multicolor", "en": "Multicolor" },
+  "descripcion": {
+    "es": "Islas de papel recortado, cada una de un tono que recorre el círculo cromático, con dos hojas de tonos vecinos asomando y confeti. Las capas de la orilla se desfasan y vuelven como cintas.",
+    "en": "Cut-paper islands, each in a tone that travels around the color wheel, with two sheets of neighboring tones peeking out and confetti. The layers along the edge drift apart and back like ribbons."
+  },
+  "autor": "Wildwall",
+  "entrada": "index.html",
+  "paletas": [
+    {
+      "nombre": { "es": "Recortes", "en": "Cutouts" },
+      "colores": ["#f7eff3", "#b0267a", "#2f5fb0", "#1f7f63", "#c24a3a"],
+      "noche": ["#1a1226", "#6e1a4e", "#1e3c70", "#14503f", "#7a2f25"]
+    },
+    {
+      "nombre": { "es": "Caramelo", "en": "Candy" },
+      "colores": ["#fff1ea", "#d23c6e", "#3a6fd8", "#2a8c7a", "#8a4fd0"],
+      "noche": ["#22141e", "#84264a", "#24468a", "#1b5a4e", "#583284"]
+    },
+    {
+      "nombre": { "es": "Tierra", "en": "Earth" },
+      "colores": ["#f1ebe3", "#a4513a", "#4f6b3a", "#3f5a7a", "#7a4a6a"],
+      "noche": ["#1c1712", "#683325", "#324426", "#283a4e", "#4e2f44"]
+    }
+  ],
+  "grupos": [
+    {
+      "nombre": { "es": "Aspecto", "en": "Look" },
+      "controles": [
+        { "clave": "isla", "nombre": { "es": "Tamaño de isla", "en": "Island size" }, "tipo": "deslizador", "min": 100, "max": 200, "paso": 5, "defecto": 120 },
+        { "clave": "borde", "nombre": { "es": "Movimiento del borde", "en": "Edge motion" }, "tipo": "deslizador", "min": 0, "max": 100, "paso": 5, "defecto": 35 }
+      ]
+    },
+    {
+      "nombre": { "es": "Papel", "en": "Paper" },
+      "controles": [
+        { "clave": "tonos", "nombre": { "es": "Cantidad de tonos", "en": "Number of tones" }, "tipo": "deslizador", "min": 2, "max": 6, "paso": 1, "defecto": 5 },
+        { "clave": "saturacion", "nombre": { "es": "Saturación", "en": "Saturation" }, "tipo": "deslizador", "min": 0, "max": 100, "paso": 1, "defecto": 70 },
+        { "clave": "hojas", "nombre": { "es": "Grosor de las hojas", "en": "Sheet thickness" }, "tipo": "deslizador", "min": 0, "max": 100, "paso": 1, "defecto": 50 },
+        { "clave": "confeti", "nombre": { "es": "Confeti", "en": "Confetti" }, "tipo": "deslizador", "min": 0, "max": 100, "paso": 1, "defecto": 50 }
+      ]
+    }
+  ],
+  "reacciones": { "puntero": true, "clic": true, "hora": true, "sonido": true }
+}

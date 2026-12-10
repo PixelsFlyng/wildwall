@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>Wildwall</AssemblyName>
+    <RootNamespace>Wildwall.App</RootNamespace>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Recursos\wildwall.ico</ApplicationIcon>
+    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+    <NoWarn>$(NoWarn);MSB3277</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4370.26" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Wildwall.Contratos\Wildwall.Contratos.csproj" />
+    <ProjectReference Include="..\Wildwall.Escritorio\Wildwall.Escritorio.csproj" />
+    <ProjectReference Include="..\Wildwall.Datos\Wildwall.Datos.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Recursos\wildwall.ico" LogicalName="wildwall.ico" />
+    <Content Include="..\..\web\**" Exclude="..\..\web\pruebas\**;..\..\web\package.json" Link="web\%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="..\..\assets\**" Link="assets\%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

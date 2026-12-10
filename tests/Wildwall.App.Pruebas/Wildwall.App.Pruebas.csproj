@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>Wildwall.App.Pruebas</RootNamespace>
+    <UseWindowsForms>true</UseWindowsForms>
+    <NoWarn>$(NoWarn);MSB3277</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4370.26" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Wildwall.App\Wildwall.App.csproj" />
+    <ProjectReference Include="..\..\src\Wildwall.Contratos\Wildwall.Contratos.csproj" />
+    <ProjectReference Include="..\Wildwall.Pruebas.Base\Wildwall.Pruebas.Base.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="caja\**" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

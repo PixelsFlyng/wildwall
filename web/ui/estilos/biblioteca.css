@@ -1,0 +1,41 @@
+/* Biblioteca, monitores, rotación y ajustes. */
+.encabezado { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--ww-e-3); }
+.encabezado .subtitulo { min-width: 0; flex: 1 1 16rem; }
+.grilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(var(--ww-miniatura-min), 1fr)); gap: var(--ww-e-4); }
+.tarjeta { position: relative; min-width: 0; background: var(--ww-bg-2); border-radius: var(--ww-r-lg); border: 1px solid var(--ww-linea-suave); transition: transform var(--ww-d-rapida), box-shadow var(--ww-d-rapida); }
+.tarjeta:hover { transform: translateY(-2px); box-shadow: var(--ww-sombra-2); }
+.tarjeta.activa { box-shadow: var(--ww-brillo-magenta); border-color: transparent; }
+.tarjeta-boton { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: pointer; border-radius: var(--ww-r-lg) var(--ww-r-lg) 0 0; overflow: hidden; }
+/* Miniatura (C25): recorte 16:10 por CSS, sin depender del tamaño de la imagen ni de los px del monitor. */
+.miniatura { aspect-ratio: var(--ww-miniatura-ratio); width: 100%; background: var(--ww-bg-0); overflow: hidden; }
+.miniatura img { width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; }
+.miniatura-falla { width: 100%; height: 100%; display: grid; place-items: center; background: linear-gradient(135deg, var(--ww-bg-3), var(--ww-bg-1)); padding: var(--ww-e-3); text-align: center; color: var(--ww-texto-2); overflow: hidden; }
+.tarjeta-pie { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--ww-e-2); padding: var(--ww-e-3); }
+.tarjeta-texto { display: grid; gap: var(--ww-e-1); min-width: 0; }
+.tarjeta-texto h3 { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.menu { position: relative; flex: none; }
+.menu summary { list-style: none; cursor: pointer; width: 36px; height: 36px; display: grid; place-items: center; border-radius: var(--ww-r-md); color: var(--ww-texto-2); font-size: var(--ww-t-xl); }
+.menu summary::-webkit-details-marker { display: none; }
+.menu summary:hover, .menu[open] summary { background: var(--ww-bg-3); color: var(--ww-texto); }
+.menu-lista { position: absolute; right: 0; bottom: 40px; z-index: 10; min-width: 190px; display: grid; gap: var(--ww-e-1); background: var(--ww-bg-2); border: 1px solid var(--ww-linea); border-radius: var(--ww-r-md); padding: var(--ww-e-2); box-shadow: var(--ww-sombra-3); }
+.menu-lista .boton { justify-content: flex-start; }
+
+.segmentos { display: inline-flex; max-width: 100%; justify-self: start; background: var(--ww-bg-1); border: 1px solid var(--ww-linea-suave); border-radius: var(--ww-r-md); padding: 2px; }
+.segmento { min-height: 32px; padding: 0 var(--ww-e-4); border: 0; background: transparent; color: var(--ww-texto-2); border-radius: var(--ww-r-sm); font: inherit; cursor: pointer; }
+.segmento:disabled { cursor: default; }
+.segmento[aria-pressed="true"], .segmento[aria-selected="true"] { background: var(--ww-magenta-fuerte); color: var(--ww-texto-sobre-acento); }
+
+.rotaciones { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--ww-e-3); }
+.rotacion-fondos, .chips-fondos { display: flex; flex-wrap: wrap; gap: var(--ww-e-2); }
+.chip-marca { display: inline-flex; align-items: center; gap: var(--ww-e-2); background: var(--ww-bg-3); border-radius: var(--ww-r-pill); padding: 4px var(--ww-e-3); cursor: pointer; font-size: var(--ww-t-sm); }
+.chip-marca input { accent-color: var(--ww-magenta); }
+.chip-marca:has(input:checked) { background: var(--ww-magenta-vela); }
+.chip-marca:has(input:focus-visible) { box-shadow: var(--ww-foco); }
+
+.monitores-esquema { display: flex; gap: var(--ww-e-3); align-items: flex-end; width: 100%; max-width: 40rem; }
+.monitor-rect { flex-basis: 0; min-width: 0; overflow: hidden; display: grid; place-content: center; gap: var(--ww-e-1); text-align: center; background: var(--ww-bg-2); color: var(--ww-texto); border: 2px solid var(--ww-linea); border-radius: var(--ww-r-md); cursor: pointer; font: inherit; }
+.monitor-rect span { color: var(--ww-texto-3); font-size: var(--ww-t-sm); }
+.monitor-rect[aria-pressed="true"] { border-color: var(--ww-magenta); box-shadow: var(--ww-brillo-magenta); }
+.rotacion .campo-fila { display: flex; justify-content: flex-start; }
+.rotacion .campo-fila input[type="number"] { flex: none; width: 100px; }

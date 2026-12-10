@@ -1,0 +1,47 @@
+{
+  "formato": "wildwall-fondo",
+  "v": 1,
+  "tipo": "programado",
+  "nombre": { "es": "Circuito", "en": "Circuit board" },
+  "descripcion": {
+    "es": "Una placa con pistas a 45°, vías y chips. Tus íconos son parches de cobre y las pistas los rodean; por ellas viajan pulsos de luz. La paleta elige el color del pulso.",
+    "en": "A board with 45° traces, vias and chips. Your icons are copper patches and the traces wrap around them, with pulses of light running along. The palette picks the pulse color."
+  },
+  "autor": "Wildwall",
+  "entrada": "index.html",
+  "paletas": [
+    {
+      "nombre": { "es": "Coral", "en": "Coral" },
+      "colores": ["#071A2B", "#2A8FBF", "#16507A", "#9FD4EA", "#FF8A5B"],
+      "noche": ["#040F1A", "#1D6487", "#0F3350", "#6F94A4", "#B36140"]
+    },
+    {
+      "nombre": { "es": "Cian", "en": "Cyan" },
+      "colores": ["#06181F", "#2AA6A0", "#145A62", "#A6E6E0", "#1FD1F0"],
+      "noche": ["#030E12", "#1D7470", "#0D3C42", "#74A19D", "#1692A8"]
+    },
+    {
+      "nombre": { "es": "Magenta", "en": "Magenta" },
+      "colores": ["#120A22", "#7A5AC8", "#3E2A78", "#CDB8F2", "#F0128E"],
+      "noche": ["#0A0614", "#553F8C", "#291C50", "#8F81A9", "#A80D63"]
+    }
+  ],
+  "grupos": [
+    {
+      "nombre": { "es": "Aspecto", "en": "Look" },
+      "controles": [
+        { "clave": "isla", "nombre": { "es": "Tamaño de isla", "en": "Island size" }, "tipo": "deslizador", "min": 100, "max": 200, "paso": 5, "defecto": 120 },
+        { "clave": "borde", "nombre": { "es": "Movimiento del borde", "en": "Edge motion" }, "tipo": "deslizador", "min": 0, "max": 100, "paso": 5, "defecto": 35 }
+      ]
+    },
+    {
+      "nombre": { "es": "Placa", "en": "Board" },
+      "controles": [
+        { "clave": "pistas", "nombre": { "es": "Densidad de pistas", "en": "Track density" }, "tipo": "deslizador", "min": 0, "max": 100, "paso": 5, "defecto": 50 },
+        { "clave": "pulsos", "nombre": { "es": "Cantidad de pulsos", "en": "Number of pulses" }, "tipo": "deslizador", "min": 0, "max": 100, "paso": 5, "defecto": 40 },
+        { "clave": "chips", "nombre": { "es": "Chips decorativos", "en": "Decorative chips" }, "tipo": "deslizador", "min": 0, "max": 100, "paso": 5, "defecto": 50 }
+      ]
+    }
+  ],
+  "reacciones": { "puntero": true, "clic": true, "hora": true, "sonido": true }
+}

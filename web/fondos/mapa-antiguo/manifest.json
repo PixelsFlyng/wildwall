@@ -1,0 +1,60 @@
+{
+  "formato": "wildwall-fondo",
+  "v": 1,
+  "tipo": "programado",
+  "nombre": { "es": "Mapa antiguo", "en": "Old map" },
+  "descripcion": {
+    "es": "Tus íconos y ventanas son islas en una carta de papel envejecido, con costas a pluma, rosa de los vientos, montes, bosques y nombres inventados.",
+    "en": "Your icons and windows become islands on an aged paper chart, with pen-drawn coasts, a compass rose, mountains, forests and made-up names."
+  },
+  "autor": "Wildwall",
+  "entrada": "index.html",
+  "paletas": [
+    {
+      "nombre": { "es": "Sepia", "en": "Sepia" },
+      "colores": ["#d9c28f", "#ebdcb0", "#4a3420", "#8c3b2a", "#6b5a32"],
+      "noche": ["#2c2a22", "#3a3326", "#d9c28f", "#b8654a", "#8f8456"]
+    },
+    {
+      "nombre": { "es": "Tinta azul", "en": "Blue ink" },
+      "colores": ["#d3d6c6", "#e8e5cf", "#1f3550", "#8c2f3a", "#3f5f6a"],
+      "noche": ["#1a2130", "#243040", "#b9c7d8", "#c06a74", "#6f8f99"]
+    },
+    {
+      "nombre": { "es": "Pergamino verde", "en": "Green parchment" },
+      "colores": ["#cbcfa8", "#e4e2bf", "#2f3a22", "#7a3b2a", "#4f6b3a"],
+      "noche": ["#20261b", "#2d3424", "#c9cfa6", "#b06a4a", "#7f9a62"]
+    }
+  ],
+  "grupos": [
+    {
+      "nombre": { "es": "Aspecto", "en": "Look" },
+      "controles": [
+        { "clave": "isla", "nombre": { "es": "Tamaño de isla", "en": "Island size" }, "tipo": "deslizador", "min": 100, "max": 200, "paso": 5, "defecto": 120 },
+        { "clave": "borde", "nombre": { "es": "Movimiento del borde", "en": "Edge motion" }, "tipo": "deslizador", "min": 0, "max": 100, "paso": 5, "defecto": 35 }
+      ]
+    },
+    {
+      "nombre": { "es": "Costa", "en": "Coast" },
+      "controles": [
+        { "clave": "irregularidad", "nombre": { "es": "Costa irregular", "en": "Coast roughness" }, "tipo": "deslizador", "min": 0, "max": 100, "paso": 1, "defecto": 55 }
+      ]
+    },
+    {
+      "nombre": { "es": "Tierra", "en": "Land" },
+      "controles": [
+        { "clave": "montes", "nombre": { "es": "Montes y bosques", "en": "Mountains and forests" }, "tipo": "deslizador", "min": 0, "max": 100, "paso": 1, "defecto": 60 },
+        { "clave": "nombres", "nombre": { "es": "Cantidad de nombres", "en": "Number of names" }, "tipo": "deslizador", "min": 0, "max": 12, "paso": 1, "defecto": 6 }
+      ]
+    },
+    {
+      "nombre": { "es": "Carta", "en": "Chart" },
+      "controles": [
+        { "clave": "rosa", "nombre": { "es": "Rosa de los vientos", "en": "Compass rose" }, "tipo": "interruptor", "min": 0, "max": 1, "paso": 1, "defecto": 1 },
+        { "clave": "rumbos", "nombre": { "es": "Líneas de rumbo", "en": "Rhumb lines" }, "tipo": "interruptor", "min": 0, "max": 1, "paso": 1, "defecto": 1 },
+        { "clave": "envejecimiento", "nombre": { "es": "Envejecimiento", "en": "Aging" }, "tipo": "deslizador", "min": 0, "max": 100, "paso": 1, "defecto": 60 }
+      ]
+    }
+  ],
+  "reacciones": { "puntero": true, "clic": true, "hora": true, "sonido": true }
+}

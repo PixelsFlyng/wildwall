@@ -1,0 +1,53 @@
+{
+  "formato": "wildwall-fondo",
+  "v": 1,
+  "tipo": "programado",
+  "nombre": { "es": "Planeta rojo", "en": "Red planet" },
+  "descripcion": {
+    "es": "Suelo de óxido con cráteres, rocas y bruma baja. Tus íconos son mesetas, el polvo se desliza por las laderas y de noche brillan las luces de una estación lejana.",
+    "en": "Rusty ground with craters, rocks and low haze. Your icons are mesas, dust slides down the slopes and at night the lights of a distant station glow."
+  },
+  "autor": "Wildwall",
+  "entrada": "index.html",
+  "paletas": [
+    {
+      "nombre": { "es": "Óxido", "en": "Rust" },
+      "colores": ["#2A1A22", "#C4694F", "#B4604A", "#8A3F33", "#4FD1C5"],
+      "noche": ["#1A1117", "#7A3F32", "#6A3A33", "#4A2A30", "#4FD1C5"]
+    },
+    {
+      "nombre": { "es": "Ocaso violeta", "en": "Violet dusk" },
+      "colores": ["#221626", "#D07A86", "#A85A6E", "#7E3A52", "#62D6E8"],
+      "noche": ["#140D18", "#7A4452", "#5E3446", "#43243A", "#62D6E8"]
+    },
+    {
+      "nombre": { "es": "Cobre", "en": "Copper" },
+      "colores": ["#1E1A1C", "#C08A6A", "#9E6A55", "#6E4436", "#7CE0B4"],
+      "noche": ["#121011", "#6E5040", "#56402F", "#3A2622", "#7CE0B4"]
+    }
+  ],
+  "grupos": [
+    {
+      "nombre": { "es": "Aspecto", "en": "Look" },
+      "controles": [
+        { "clave": "isla", "nombre": { "es": "Tamaño de isla", "en": "Island size" }, "tipo": "deslizador", "min": 100, "max": 200, "paso": 5, "defecto": 120 },
+        { "clave": "borde", "nombre": { "es": "Movimiento del borde", "en": "Edge motion" }, "tipo": "deslizador", "min": 0, "max": 100, "paso": 5, "defecto": 35 }
+      ]
+    },
+    {
+      "nombre": { "es": "Superficie", "en": "Surface" },
+      "controles": [
+        { "clave": "crateres", "nombre": { "es": "Cráteres", "en": "Craters" }, "tipo": "deslizador", "min": 0, "max": 100, "paso": 5, "defecto": 50 },
+        { "clave": "luz", "nombre": { "es": "Ángulo de la luz", "en": "Light angle" }, "tipo": "deslizador", "min": 0, "max": 355, "paso": 5, "defecto": 225 }
+      ]
+    },
+    {
+      "nombre": { "es": "Atmósfera", "en": "Atmosphere" },
+      "controles": [
+        { "clave": "polvo", "nombre": { "es": "Polvo en el aire", "en": "Dust in the air" }, "tipo": "deslizador", "min": 0, "max": 100, "paso": 5, "defecto": 40 },
+        { "clave": "tormenta", "nombre": { "es": "Tormenta de polvo", "en": "Dust storm" }, "tipo": "interruptor", "min": 0, "max": 1, "paso": 1, "defecto": 0 }
+      ]
+    }
+  ],
+  "reacciones": { "puntero": true, "clic": true, "hora": true, "sonido": true }
+}

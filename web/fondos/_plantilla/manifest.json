@@ -1,0 +1,34 @@
+{
+  "formato": "wildwall-fondo",
+  "v": 1,
+  "tipo": "programado",
+  "nombre": { "es": "Mi fondo", "en": "My wallpaper" },
+  "descripcion": {
+    "es": "Plantilla para crear tu propio fondo: agua, islas alrededor de tus íconos y ventanas, y reacciones al puntero, al clic, a la hora y al sonido.",
+    "en": "A starting point for your own wallpaper: water, islands around your icons and windows, and reactions to the pointer, clicks, time of day and sound."
+  },
+  "autor": "Wildwall",
+  "entrada": "index.html",
+  "paletas": [
+    {
+      "nombre": { "es": "Océano", "en": "Ocean" },
+      "colores": ["#12395a", "#e8d9a8", "#f4ecd0", "#ff8a5c", "#8fd3e8"],
+      "noche": ["#050f1c", "#4a4636", "#7d7a66", "#c0603a", "#3c6a86"]
+    },
+    {
+      "nombre": { "es": "Atardecer", "en": "Sunset" },
+      "colores": ["#3a1f52", "#f0c88a", "#ffe9c4", "#f0128e", "#ffb36b"]
+    }
+  ],
+  "grupos": [
+    {
+      "nombre": { "es": "Mar", "en": "Sea" },
+      "controles": [
+        { "clave": "radio", "nombre": { "es": "Tamaño de las islas", "en": "Island size" }, "tipo": "deslizador", "min": 10, "max": 200, "paso": 1, "defecto": 50 },
+        { "clave": "olas", "nombre": { "es": "Cantidad de olas", "en": "Number of waves" }, "tipo": "deslizador", "min": 0, "max": 100, "paso": 1, "defecto": 40 },
+        { "clave": "brillos", "nombre": { "es": "Brillos en el agua", "en": "Sparkles on the water" }, "tipo": "interruptor", "min": 0, "max": 1, "paso": 1, "defecto": 1 }
+      ]
+    }
+  ],
+  "reacciones": { "puntero": true, "clic": true, "hora": true, "sonido": true }
+}

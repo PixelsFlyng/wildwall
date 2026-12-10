@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>Wildwall.Datos.Pruebas</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Wildwall.Datos\Wildwall.Datos.csproj" />
+    <ProjectReference Include="..\..\src\Wildwall.Contratos\Wildwall.Contratos.csproj" />
+    <ProjectReference Include="..\Wildwall.Pruebas.Base\Wildwall.Pruebas.Base.csproj" />
+  </ItemGroup>
+</Project>

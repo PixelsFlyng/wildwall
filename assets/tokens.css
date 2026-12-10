@@ -1,0 +1,139 @@
+/* Wildwall: tokens de la interfaz de la app (ajustes, editor, galeria). Oscuro por defecto. */
+:root {
+  color-scheme: dark;
+
+  /* Superficies */
+  --ww-bg-0: #0A0710;
+  --ww-bg-1: #130E1B;
+  --ww-bg-2: #1C1527;
+  --ww-bg-3: #281E37;
+  --ww-linea: #3A2D4D;
+  --ww-linea-suave: #2A2038;
+
+  /* Texto */
+  --ww-texto: #F3EEF8;
+  --ww-texto-2: #B3A8C4;
+  --ww-texto-3: #8A7E9E;
+  --ww-texto-sobre-acento: #FFFFFF;
+
+  /* Acentos: magenta y cyan, sin amarillo */
+  --ww-magenta: #F0128E;
+  --ww-magenta-fuerte: #D10F7C;
+  --ww-magenta-hover: #E0107F;
+  --ww-magenta-claro: #FF4DAE;
+  --ww-magenta-vela: rgba(240, 18, 142, .16);
+  --ww-cyan: #1FD1F0;
+  --ww-cyan-vela: rgba(31, 209, 240, .14);
+
+  /* Estados */
+  --ww-ok: #3DDC97;
+  --ww-aviso: #FF9A6B;
+  --ww-error: #FF6B7A;
+
+  /* Tipografia (fuentes del sistema, funciona sin internet) */
+  --ww-fuente: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --ww-fuente-titulo: "Segoe UI Variable Display", "Segoe UI Semibold", "Segoe UI", system-ui, sans-serif;
+  --ww-fuente-mono: "Cascadia Mono", Consolas, "Courier New", monospace;
+  --ww-t-xs: 12px;
+  --ww-t-sm: 13px;
+  --ww-t-md: 14px;
+  --ww-t-lg: 16px;
+  --ww-t-xl: 20px;
+  --ww-t-2xl: 28px;
+  --ww-t-3xl: 40px;
+  --ww-peso-normal: 400;
+  --ww-peso-medio: 600;
+  --ww-peso-fuerte: 700;
+  --ww-interlineado: 1.45;
+
+  /* Espaciado (base 4) */
+  --ww-e-1: 4px;
+  --ww-e-2: 8px;
+  --ww-e-3: 12px;
+  --ww-e-4: 16px;
+  --ww-e-5: 24px;
+  --ww-e-6: 32px;
+  --ww-e-7: 48px;
+
+  /* Radios */
+  --ww-r-sm: 6px;
+  --ww-r-md: 10px;
+  --ww-r-lg: 16px;
+  --ww-r-pill: 999px;
+
+  /* Sombras y brillos */
+  --ww-sombra-1: 0 1px 2px rgba(0, 0, 0, .5);
+  --ww-sombra-2: 0 8px 24px rgba(0, 0, 0, .45);
+  --ww-sombra-3: 0 18px 48px rgba(0, 0, 0, .6);
+  --ww-brillo-magenta: 0 0 0 1px var(--ww-magenta), 0 0 24px rgba(240, 18, 142, .35);
+  --ww-foco: 0 0 0 2px var(--ww-bg-0), 0 0 0 4px var(--ww-cyan);
+
+  /* Movimiento */
+  --ww-d-rapida: 120ms;
+  --ww-d-normal: 200ms;
+  --ww-d-lenta: 360ms;
+  --ww-d-transicion-fondo: 1200ms;
+  --ww-curva: cubic-bezier(.2, .8, .2, 1);
+  --ww-curva-salida: cubic-bezier(.4, 0, 1, 1);
+
+  /* Medidas de la app */
+  --ww-nav-ancho: 220px;
+  --ww-miniatura-ratio: 16 / 10;
+  --ww-boton-alto: 36px;
+  --ww-campo-alto: 36px;
+
+  /* v2: estructura estable (barra superior fija, solo scrollea un panel por dentro) */
+  --ww-ventana-min-ancho: 820px;
+  --ww-ventana-min-alto: 560px;
+  --ww-barra-alto: 52px;            /* barra superior fija: logo, Volver, Guardar */
+  --ww-nav-ancho-compacto: 64px;    /* barra lateral solo con iconos, bajo 960px de ancho */
+  --ww-panel-ancho: 340px;          /* ajustes del fondo */
+  --ww-editor-capas-ancho: 220px;
+  --ww-editor-props-ancho: 280px;
+  --ww-miniatura-min: 220px;        /* grilla: repeat(auto-fill, minmax(var(--ww-miniatura-min), 1fr)) */
+  --ww-scroll-ancho: 10px;
+  --ww-scroll-pulgar: #3A2D4D;
+  --ww-scroll-pulgar-hover: #54406E;
+
+  /* v2: reacomodo por etapas del fondo (ver DISENO.md, Movimiento) */
+  --ww-etapa-espera: 1000ms;        /* tras soltar, antes de empezar */
+  --ww-etapa-salen: 450ms;          /* se van las decoraciones de la zona */
+  --ww-etapa-tierra: 900ms;         /* la tierra crece o se achica */
+  --ww-etapa-vuelven: 600ms;        /* vuelven las decoraciones */
+  --ww-curva-tierra: cubic-bezier(.45, 0, .2, 1);
+
+  /* v3: color de la isla bajo los nombres de los iconos (sin cuadrado; blanco sobre estos colores >= 3:1) */
+  --ww-isla-mapa: #7A5C3A;
+  --ww-isla-carta: #2F6E93;
+  --ww-isla-neon: #1B1030;
+  --ww-isla-zen: #7A6E58;
+  --ww-isla-pradera: #5E8F5A;
+  --ww-isla-cosmos: #120C2E;
+  --ww-isla-retro: #3A2A8A;
+  --ww-isla-multicolor: #B0267A;
+  --ww-isla-playa: #8A6A5C;
+  --ww-isla-rompecabezas: #2B4C7E;
+  --ww-isla-planeta: #8A3F33;
+  --ww-isla-terminal: #0C2A20;
+  --ww-isla-circuito: #16507A;
+  --ww-isla-tamano-defecto: 120;     /* % (v2: 140) */
+  --ww-borde-movimiento-defecto: 35; /* % */
+  --ww-borde-ciclo-min: 6s;
+  --ww-borde-ciclo-max: 14s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --ww-d-rapida: 0ms;
+    --ww-d-normal: 0ms;
+    --ww-d-lenta: 0ms;
+    --ww-d-transicion-fondo: 0ms;
+  }
+}
+
+/* Contraste alto de Windows */
+@media (forced-colors: active) {
+  :root {
+    --ww-foco: 0 0 0 3px Highlight;
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "formato": "wildwall-fondo",
+  "v": 1,
+  "tipo": "programado",
+  "nombre": { "es": "Retro de videojuegos", "en": "Retro arcade" },
+  "descripcion": {
+    "es": "Plataformas de píxeles con pasto menta sobre un cielo en bandas, nubes de bloques, arbolitos y monedas rosadas. La orilla se enciende en cascada, a saltos.",
+    "en": "Pixel platforms with mint grass under a banded sky, block clouds, little trees and pink coins. The edge lights up in a stepped cascade."
+  },
+  "autor": "Wildwall",
+  "entrada": "index.html",
+  "paletas": [
+    {
+      "nombre": { "es": "Arcade", "en": "Arcade" },
+      "colores": ["#5b49c8", "#2b2070", "#3a2a8a", "#3ddc97", "#ff4dae"],
+      "noche": ["#241a5e", "#120b2e", "#241a5e", "#23875e", "#a8336f"]
+    },
+    {
+      "nombre": { "es": "Consola portátil", "en": "Handheld" },
+      "colores": ["#86b89c", "#3f7864", "#1e4436", "#c8eea2", "#e85a86"],
+      "noche": ["#2a4a40", "#13261f", "#10261d", "#6e9c68", "#9c3c5a"]
+    },
+    {
+      "nombre": { "es": "Neón", "en": "Neon" },
+      "colores": ["#3a1468", "#120626", "#26104a", "#1fd1f0", "#f0128e"],
+      "noche": ["#1e0a38", "#08020f", "#170a30", "#138ba3", "#a30d62"]
+    }
+  ],
+  "grupos": [
+    {
+      "nombre": { "es": "Aspecto", "en": "Look" },
+      "controles": [
+        { "clave": "isla", "nombre": { "es": "Tamaño de isla", "en": "Island size" }, "tipo": "deslizador", "min": 100, "max": 200, "paso": 5, "defecto": 120 },
+        { "clave": "borde", "nombre": { "es": "Movimiento del borde", "en": "Edge motion" }, "tipo": "deslizador", "min": 0, "max": 100, "paso": 5, "defecto": 35 }
+      ]
+    },
+    {
+      "nombre": { "es": "Píxeles", "en": "Pixels" },
+      "controles": [
+        { "clave": "pixel", "nombre": { "es": "Tamaño del píxel", "en": "Pixel size" }, "tipo": "deslizador", "min": 4, "max": 16, "paso": 2, "defecto": 8 },
+        { "clave": "densidad", "nombre": { "es": "Densidad de decoración", "en": "Decoration density" }, "tipo": "deslizador", "min": 0, "max": 100, "paso": 1, "defecto": 50 }
+      ]
+    },
+    {
+      "nombre": { "es": "Noche", "en": "Night" },
+      "controles": [
+        { "clave": "estrellas", "nombre": { "es": "Estrellas de noche", "en": "Night stars" }, "tipo": "deslizador", "min": 0, "max": 100, "paso": 1, "defecto": 60 }
+      ]
+    }
+  ],
+  "reacciones": { "puntero": true, "clic": true, "hora": true, "sonido": true }
+}

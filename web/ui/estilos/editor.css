@@ -1,0 +1,78 @@
+/* Editor (C23): sin scroll de página. Capas, vista previa y propiedades tienen alto fijo y cada uno scrollea por dentro. */
+.editor {
+  display: grid; gap: var(--ww-e-3); min-height: 0; height: 100%;
+  grid-template-columns: var(--ww-editor-capas-ancho) minmax(0, 1fr) var(--ww-editor-props-ancho);
+  grid-template-rows: minmax(0, 1fr);
+  grid-template-areas: "izq centro der";
+}
+.editor-izq { grid-area: izq; }
+.editor-der { grid-area: der; }
+.editor-centro { grid-area: centro; }
+.editor-col, .editor-centro { min-width: 0; min-height: 0; overflow: auto; scrollbar-gutter: stable; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--ww-e-3); align-content: start; }
+.editor-col .panel { min-width: 0; padding: var(--ww-e-3); }
+.editor-col .boton { white-space: normal; text-align: center; max-width: 100%; }
+.editor-pestanas { display: none; }
+.editor-pestanas .segmento { flex: 1 1 0; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.barra-titulo .editor-nombre { flex: 0 1 22rem; min-width: 4rem; font: var(--ww-peso-medio) var(--ww-t-lg) var(--ww-fuente-titulo); }
+h1.editor-nombre { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sin-guardar { flex: none; color: var(--ww-magenta); font-size: var(--ww-t-lg); }
+.sin-guardar[hidden] { display: inline; visibility: hidden; } /* reserva su lugar: la barra no se corre */
+.editor-pie { display: flex; flex-wrap: wrap; gap: var(--ww-e-2); align-items: center; }
+.banner { background: var(--ww-cyan-vela); color: var(--ww-texto); padding: var(--ww-e-2) var(--ww-e-3); border-radius: var(--ww-r-md); flex: 1 1 12rem; min-width: 0; }
+
+/* Bajo 1100 px (con el lateral de 220, la vista previa quedaba en ~230 px): Capas y Propiedades son dos pestañas de un solo panel. */
+@media (max-width: 1099.98px) {
+  .editor {
+    grid-template-columns: minmax(0, 1fr) var(--ww-editor-props-ancho);
+    grid-template-rows: auto minmax(0, 1fr);
+    grid-template-areas: "centro pest" "centro lado";
+  }
+  .editor-pestanas { display: flex; width: 100%; justify-self: stretch; grid-area: pest; }
+  .editor-pestanas .segmento { padding: 0 var(--ww-e-2); }
+  .editor-izq, .editor-der { grid-area: lado; }
+  .editor[data-pestana="izq"] .editor-der, .editor[data-pestana="der"] .editor-izq { display: none; }
+}
+
+/* Capas */
+.capas-lista { display: grid; gap: var(--ww-e-1); }
+.capa { min-width: 0; display: flex; align-items: center; gap: var(--ww-e-1); background: var(--ww-bg-1); border: 1px solid var(--ww-linea-suave); border-radius: var(--ww-r-md); padding: 2px; }
+.capa.activa { border-color: var(--ww-magenta); box-shadow: var(--ww-brillo-magenta); }
+.capa.apagada .capa-nombre { color: var(--ww-texto-3); text-decoration: line-through; }
+.capa-nombre { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-align: left; background: none; border: 0; color: var(--ww-texto); font: inherit; min-height: 32px; padding: 0 var(--ww-e-2); cursor: pointer; }
+.capa-acciones { flex: none; display: flex; gap: 2px; }
+.capa-acciones .boton.icono { min-width: 28px; min-height: 28px; }
+.capas-agregar { display: flex; flex-wrap: wrap; gap: var(--ww-e-1); }
+.vacio-capas { color: var(--ww-aviso); font-size: var(--ww-t-sm); }
+.props-cuerpo { display: grid; gap: var(--ww-e-3); }
+.imagen-nombre { color: var(--ww-texto-2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.grupo { display: grid; gap: var(--ww-e-3); }
+.grupo summary { cursor: pointer; font-weight: var(--ww-peso-medio); padding: var(--ww-e-1) 0; }
+.grupo > :not(summary) { margin-top: var(--ww-e-3); }
+
+/* Vista previa: la escena tiene el tamaño del monitor en px CSS y se achica con transform */
+.vp-marco { width: 100%; position: relative; overflow: hidden; border-radius: var(--ww-r-md); border: 1px solid var(--ww-linea); background: #000; }
+.vp-escena { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+.vp-escena iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: #000; }
+.vp-capa { position: absolute; inset: 0; touch-action: none; }
+.vp-capa.oculta > * { visibility: hidden; }
+.vp-icono, .vp-ventana { position: absolute; touch-action: none; }
+.vp-icono { background: rgba(255, 255, 255, .22); border: 1px solid rgba(255, 255, 255, .45); border-radius: 12px; cursor: grab; display: grid; place-items: center; }
+.vp-icono-marca { width: 36px; height: 36px; border-radius: 8px; background: rgba(255, 255, 255, .55); }
+.vp-ventana { background: rgba(28, 21, 39, .86); border: 1px solid rgba(255, 255, 255, .4); border-radius: 10px; box-shadow: 0 8px 30px rgba(0, 0, 0, .5); }
+.vp-barra { height: 34px; display: flex; align-items: center; gap: 6px; padding: 0 12px; background: rgba(255, 255, 255, .12); border-radius: 10px 10px 0 0; cursor: grab; }
+.vp-punto { width: 10px; height: 10px; border-radius: 50%; background: rgba(255, 255, 255, .5); }
+.vp-asa { position: absolute; right: 0; bottom: 0; width: 22px; height: 22px; cursor: nwse-resize; background: linear-gradient(135deg, transparent 50%, rgba(255, 255, 255, .6) 50%); border-radius: 0 0 10px 0; }
+.vp-icono:focus-visible, .vp-ventana:focus-visible { outline: 3px solid var(--ww-cyan); box-shadow: none; }
+.vp-barra-controles { display: flex; flex-wrap: wrap; gap: var(--ww-e-3); align-items: center; }
+.vp-barra-controles > .deslizador { flex: 1 1 12rem; min-width: 0; }
+
+/* Círculo cromático */
+.color-panel { display: grid; gap: var(--ww-e-3); justify-items: center; }
+.circulo { border-radius: 50%; cursor: crosshair; touch-action: none; }
+.esquemas { display: flex; flex-wrap: wrap; gap: var(--ww-e-1); justify-content: center; }
+.muestras { display: grid; grid-template-columns: repeat(5, 1fr); gap: var(--ww-e-1); width: 100%; }
+.muestra { display: grid; gap: 2px; justify-items: center; font-size: var(--ww-t-xs); color: var(--ww-texto-3); }
+.muestra input[type="color"] { width: 36px; height: 36px; padding: 0; border: 1px solid var(--ww-linea); border-radius: var(--ww-r-sm); background: none; cursor: pointer; }
+.paletas-fondo { display: flex; flex-wrap: wrap; gap: var(--ww-e-2); justify-content: center; }
+.paleta-fondo { display: flex; padding: 0; border: 1px solid var(--ww-linea); border-radius: var(--ww-r-sm); overflow: hidden; cursor: pointer; background: none; }
+.paleta-fondo .mini { width: 16px; height: 28px; display: block; }

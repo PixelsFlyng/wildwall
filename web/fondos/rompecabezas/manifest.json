@@ -1,0 +1,48 @@
+{
+  "formato": "wildwall-fondo",
+  "v": 1,
+  "tipo": "programado",
+  "nombre": { "es": "Rompecabezas", "en": "Jigsaw" },
+  "descripcion": {
+    "es": "Cada isla es una pieza de cartón con lengüetas y muescas redondas, sobre un tablero con las siluetas de las piezas y algunas sueltas. Las lengüetas salen y entran apenas, como piezas que encastran.",
+    "en": "Each island is a cardboard piece with round tabs and blanks, on a board with the outlines of the pieces and a few loose ones. The tabs ease in and out, like pieces snapping into place."
+  },
+  "autor": "Wildwall",
+  "entrada": "index.html",
+  "paletas": [
+    {
+      "nombre": { "es": "Clásico", "en": "Classic" },
+      "colores": ["#2b4c7e", "#c04a38", "#217f6a", "#6e45aa", "#8a3a6e"],
+      "noche": ["#14233c", "#6e2a22", "#134a3d", "#3f2766", "#4e2040"]
+    },
+    {
+      "nombre": { "es": "Madera", "en": "Wood" },
+      "colores": ["#5a3e36", "#1f6f7a", "#b03a6a", "#3f6f3a", "#2f5fb0"],
+      "noche": ["#2a1d1a", "#12404a", "#66223e", "#244022", "#1c3866"]
+    },
+    {
+      "nombre": { "es": "Pizarra", "en": "Slate" },
+      "colores": ["#1f4d4a", "#c2563a", "#7a3fa0", "#2f5fb0", "#b0405a"],
+      "noche": ["#0f2624", "#70321f", "#47255e", "#1c3866", "#66253a"]
+    }
+  ],
+  "grupos": [
+    {
+      "nombre": { "es": "Aspecto", "en": "Look" },
+      "controles": [
+        { "clave": "isla", "nombre": { "es": "Tamaño de isla", "en": "Island size" }, "tipo": "deslizador", "min": 100, "max": 200, "paso": 5, "defecto": 120 },
+        { "clave": "borde", "nombre": { "es": "Movimiento del borde", "en": "Edge motion" }, "tipo": "deslizador", "min": 0, "max": 100, "paso": 5, "defecto": 35 }
+      ]
+    },
+    {
+      "nombre": { "es": "Piezas", "en": "Pieces" },
+      "controles": [
+        { "clave": "lengueta", "nombre": { "es": "Tamaño de lengüeta", "en": "Tab size" }, "tipo": "deslizador", "min": 0, "max": 100, "paso": 1, "defecto": 50 },
+        { "clave": "colores", "nombre": { "es": "Colores de pieza", "en": "Piece colors" }, "tipo": "deslizador", "min": 2, "max": 5, "paso": 1, "defecto": 4 },
+        { "clave": "sueltas", "nombre": { "es": "Piezas sueltas", "en": "Loose pieces" }, "tipo": "deslizador", "min": 0, "max": 100, "paso": 1, "defecto": 40 },
+        { "clave": "carton", "nombre": { "es": "Brillo de cartón", "en": "Cardboard sheen" }, "tipo": "deslizador", "min": 0, "max": 100, "paso": 1, "defecto": 50 }
+      ]
+    }
+  ],
+  "reacciones": { "puntero": true, "clic": true, "hora": true, "sonido": true }
+}
